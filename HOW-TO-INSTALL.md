@@ -1,5 +1,3 @@
-<h1>HOW TO INSTALL:</h1>
-
 **SpaceX RO Falcons - KOS CODE - INTRO:**
 [![SpaceX RO Falcons - KOS CODE - INTRO](https://i.imgur.com/23s2mj5.png)](https://www.youtube.com/watch?v=4oGvIZlObH8)
 
